@@ -1,0 +1,6 @@
+"permitir alteração de senha da plataforma APENAS se souber a atual", ""
+"permitir alternar entre as contas de e-mail atribuídas", ""
+"permitir recuperação de senha de acordo com credenciais atribuídas", ""
+"implementar critérios de expiração de senha", ""
+"implementar 2FA com chave de acesso", ""
+"montar servidor para validação 2FA de chaves de acesso", ""
